@@ -7,3 +7,5 @@ processed_data
 models
 
 *.h5
+__pycache__/
+*.pyc
